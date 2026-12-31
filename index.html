@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>공공 ARCHIVE</title>
+  <meta name="description" content="공공의 공개 작품과 캐릭터를 수록한 다크 아카이브. 작품을 열면 캐릭터가, 캐릭터를 열면 원문 소개가 펼쳐집니다.">
+  <meta name="robots" content="noindex, nofollow, noarchive, nosnippet, noimageindex">
+  <meta name="googlebot" content="noindex, nofollow, noarchive, nosnippet, noimageindex">
+  <meta name="theme-color" content="#09090c">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="atmosphere" aria-hidden="true"></div>
+  <div class="grain" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <a class="brand" href="#/" aria-label="공공 ARCHIVE 홈">
+      <span class="brand-mark">공공</span>
+      <span class="brand-divider" aria-hidden="true"></span>
+      <span class="brand-sub">ARCHIVE</span>
+    </a>
+    <nav class="site-nav" aria-label="주요 메뉴">
+      <a href="#/" data-nav="works">WORKS</a>
+      <a href="#/characters" data-nav="characters">CHARACTERS</a>
+      <a href="#/guide" data-nav="guide">GUIDE</a>
+    </nav>
+  </header>
+
+  <main id="app" tabindex="-1"></main>
+
+  <footer class="site-footer">
+    <div class="footer-brand">
+      <span class="footer-mark">공공</span>
+      <span class="footer-sub">ARCHIVE</span>
+    </div>
+    <p class="footer-note">공개된 작품과 인물의 기록 · 2026</p>
+  </footer>
+
+  <noscript>
+    <div class="noscript">이 아카이브를 열람하려면 JavaScript가 필요합니다.</div>
+  </noscript>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
